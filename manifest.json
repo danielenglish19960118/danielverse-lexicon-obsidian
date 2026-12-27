@@ -1,10 +1,10 @@
 {
   "id": "danielverse-lexicon",
   "name": "DanielVerse Lexicon",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAppVersion": "1.0.0",
   "description": "Search a free 20,000-entry English lexicon for definitions, IPA, synonyms, and categories, and insert entries into notes.",
   "author": "Chenghan Yang",
-  "authorUrl": "https://github.com/danielpanda19960118",
+  "authorUrl": "https://github.com/danielenglish19960118",
   "isDesktopOnly": true
 }
