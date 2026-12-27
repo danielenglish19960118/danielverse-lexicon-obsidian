@@ -1,0 +1,5 @@
+.danielverse-lexicon-input { width: 100%; margin-bottom: 8px; }
+.danielverse-lexicon-status { color: var(--text-muted); font-size: var(--font-ui-small); }
+.danielverse-lexicon-results { display: flex; flex-direction: column; gap: 6px; max-height: 55vh; overflow-y: auto; }
+.danielverse-lexicon-entry { text-align: left; height: auto; padding: 8px 10px; white-space: normal; }
+.danielverse-lexicon-meta { color: var(--text-muted); font-size: var(--font-ui-small); margin-top: 4px; }
