@@ -1,0 +1,20 @@
+name: Release
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version tag (must match manifest.json)
+        required: true
+        default: "1.0.0"
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create release with plugin files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version }}
+        run: gh release create "$VERSION" main.js manifest.json styles.css --title "$VERSION" --notes "DanielVerse Lexicon $VERSION - free desktop Obsidian plugin to search the 20,000-entry English lexicon."
